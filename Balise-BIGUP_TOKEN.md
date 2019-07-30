@@ -9,11 +9,11 @@ Cette balise dans son usage par défaut doit avoir accès à `#ENV{form}` et
 `#ENV{formulaire_args}`. Attention donc si elle est utilisée dans
 une inclusion à bien transmettre `env` ou ces 2 valeurs.
 
-[La balise `#SAISIE_FICHIER`](/balises/saisie-fichier) s'en occupe.
+[La balise `#SAISIE_FICHIER`](balise-SAISIE-fichier) s'en occupe.
 
 ## Syntaxe
 
-La balise `#BIGUP_TOKEN` acceptè 4 arguments, qui sont récupérés dans 
+La balise `#BIGUP_TOKEN` accèpte 4 arguments, qui sont récupérés dans 
 l'environnement courant s'ils ne sont pas transmis directement. 
 
 Sa syntaxe complète par défaut est 
