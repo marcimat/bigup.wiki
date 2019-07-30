@@ -53,7 +53,7 @@ de Flow.js.
 
 Le token peut être calculé en utilisant la balise `#BIGUP_TOKEN{nom}`
 où 'nom' est la valeur du name de l'input. La balise doit accéder à `#ENV{form}` et `#ENV{formulaire_args}`. 
-[Plus de détail sur la balise `#BIGUP_TOKEN`](/balise-BIGUP_TOKEN)
+[Plus de détail sur la balise `#BIGUP_TOKEN`](balise-BIGUP_TOKEN)
 
 Le token est valide 24h par défaut (afficher le formulaire
 donne systématiquement un nouveau token).
@@ -67,7 +67,7 @@ la saisie concernée les valeurs `form` et `formulaire_args`
 qui pourront servir à la balise `#BIGUP_TOKEN`. Elle transmet également,
 dans la clé `fichiers` la liste des fichiers présents de ce formulaire.
 
-[Plus de détail sur la balise `#SAISIE_FICHIER`](/balise-SAISIE-fichier)
+[Plus de détail sur la balise `#SAISIE_FICHIER`](balise-SAISIE-fichier)
 
 
 ## La saisie `bigup`
@@ -90,7 +90,7 @@ Exemple :
         label=Un fichier pdf (par extension),
         accept=.pdf})]
 
-[Plus de détails sur la saisie `bigup`](/saisies/bigup)
+[Plus de détails sur la saisie `bigup`](balise-SAISIE-bigup)
 
 ## Les nettoyages
 
@@ -100,7 +100,7 @@ qui utilisaient un formulaire avec de tels fichiers évidemment).
 
 Bigup cependant s'occupe de nettoyer dès qu'il le peut son répertoire cache (dès qu'il comprend qu'un fichier a été utilisé ou aurait du l'être), et également enlève les vieux fichiers via une tâche périodique.
 
-Pour plus de détails lire : [les nettoyages des fichiers](nettoyages-des-fichiers)
+Pour plus de détails lire : [les nettoyages des fichiers](Nettoyages-des-fichiers)
 
 ## Création d'un formulaire pour téléverser les fichiers
 
@@ -130,4 +130,4 @@ Cette valeur est transmise avec le token calculé, et est inscrite
 dans le chemin de cache des fichiers reçu. Cela permet, à partir
 d'un fichier cache donné, de recréer le `$_FILES` qui lui correspondait.
 
-[Note sur les input file html5](note-input-file-html5)
+[Note sur les input file html5](Note-input-file-html5)
