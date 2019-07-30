@@ -26,7 +26,7 @@ Les fichiers en attente sont stockés selon un répertoire précis,
 qui dépend du formulaire, de l'auteur, du champ (name de l'input),
 du fichier lui-même, dans le répertoire `_DIR_TMP/bigupload`.
 
-Pour plus de détails sur ce répertoire, lire : [stockage temporaire des fichiers](stockage-temporaire-des-fichiers)
+Pour plus de détails sur ce répertoire, lire : [stockage temporaire des fichiers](Stockage-temporaire-des-fichiers)
 
 ## 2. Téléverser des fichiers en javascript
 
@@ -53,7 +53,7 @@ de Flow.js.
 
 Le token peut être calculé en utilisant la balise `#BIGUP_TOKEN{nom}`
 où 'nom' est la valeur du name de l'input. La balise doit accéder à `#ENV{form}` et `#ENV{formulaire_args}`. 
-[Plus de détail sur la balise `#BIGUP_TOKEN`](/balises/bigup-token)
+[Plus de détail sur la balise `#BIGUP_TOKEN`](/balise-BIGUP_TOKEN)
 
 Le token est valide 24h par défaut (afficher le formulaire
 donne systématiquement un nouveau token).
@@ -67,7 +67,7 @@ la saisie concernée les valeurs `form` et `formulaire_args`
 qui pourront servir à la balise `#BIGUP_TOKEN`. Elle transmet également,
 dans la clé `fichiers` la liste des fichiers présents de ce formulaire.
 
-[Plus de détail sur la balise `#SAISIE_FICHIER`](/balises/saisie-fichier)
+[Plus de détail sur la balise `#SAISIE_FICHIER`](/balise-SAISIE-fichier)
 
 
 ## La saisie `bigup`
